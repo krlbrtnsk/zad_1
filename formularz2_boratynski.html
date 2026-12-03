@@ -1,43 +1,84 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="pl-PL">
-     <head> 
-             <meta charset="utf-8"> 
-             <meta name="author" content="Karol Boratyński">
-             <meta name="description" content="formularz">
-             <title>ZADANIE FORMULARZ</title> 
-     </head> 
+<html>
+<head>
+<meta charset="utf-8">
+<title> Formularz </title>
+</head>
+<script>
+        window.onload = function(){
+                document.getElementById('niespodzianka').onclick = function(){
+                        alert('przycisk przyciśnięty')
+                }
+        }
+</script>
+<body bgcolor="#00b4d8">
+<center><h1> Ankieta dotycząca obsługi klienta </h1></center>
+<form enctype="text/plain" action="mailto:mkryniew@wp.pl" subject="formularz_dane" method="Post">
+<TABLE>
+<TR height="100">
+<TD width="500">
+<b>Imię</b>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<input name="imie" size="22">
+<br><br>
+<b>Drugie imię</b>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+&nbsp&nbsp&nbsp&nbsp<input name="drugie" size="22">
+<br><br>
+<b>Nazwisko</b>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<input
+name="nazwisko" size="22">
+<br><br>
+<b>Firma (opcjonalne)</b>&nbsp&nbsp<input name="login" size="22"><nobr><br>
+</TD>
+<TD width="300" >
+<center><fontsize="5" color="red"><b>Jaki był problem?</b></font></center><br>
 
-    <body style="background-color: #87CEFA;">
-    <a href="index.html">Wróć do głównego pliku</a><br><br>
+<center><select>
+<option value="autobus">Konto</option>
+<option value="motocykl">Dostawa paczki</option>
+<option value="prom">Portfel</option>
+<option value="samolot">Błąd w stronie</option>
+<option value="lodz">RODO</option>
+<option value="kajak">Inne</option>
+</select></center>
+</TD>
+<TD width="500">Pracownik obsługi klienta był:
+<br><br>
+<input type="checkbox" name="ciastko" value="k"> Komunikatywny
+<br><br>
+<input type="checkbox" name="ciastko" value="m"> Pomocny
+<br><br>
+<input type="checkbox" name="ciastko" value="inna"> Miły
+<br><br><br>
+<nobr>Proszę dodać dodatkowe uwagi/pochwały poniżej. (max 100 znaków)</nobr>
+<br><br>
+<input name="inna" size="25" maxlength="100">
+</TD>
+</TR>
+<TR height="200">
+<TD><nobr>Czy pan(i) polecił(a)by naszą stronę rówieśnikom?</nobr>
+<br><br>
+<label><input type="radio" name="pyt3" value="tak">Tak</label>
+<br><br>
+<label><input type="radio" name="pyt3" value="tak">Nie</label>
+<br><br>
+<label><input type="radio" name="pyt3" value="tak">Nie wiem</label>
 
-    <center><h1>Formularz oceny obsługi klienta</h1></center>
-
-    <!-- lewe opcje-->
-     <form enctype="text/plain" action="mailto:mkryniew@wp.pl">
-
-        <div style="display: block; align-content: space-between; width: 20%; background-color: aliceblue;">
-                <tr>
-                        <td>Imię</td>
-                        <td><textarea></textarea></td>
-                </tr><br>
-
-                <tr>
-                        <td>Drugie imię</td>
-                        <td><textarea></textarea></td>
-                </tr><br>
-
-                <tr>
-                        <td>Nazwisko</td>
-                        <td><textarea></textarea></td>
-                </tr><br>
-
-                <tr>
-                        <td>Pseudonim artystyczny</td>
-                        <td><textarea></textarea></td>
-                </tr><br>
-        </div>
-
-     </form>
-
-    </body>
+<br><br><b> W polu poniżej wpisz opinię na temat pogody</b>
+<table>
+        <TD>Podaj czas &nbsp&nbsp&nbsp&nbsp<input type="time"><br></TD>
+        <TD>Podaj datę &nbsp&nbsp&nbsp&nbsp&nbsp<input type="date"><br></TD>
+        <TD>Wybierz kolor &nbsp&nbsp<input type="color"><br></TD>
+        <TD>To coś<input type="range"><br>
+        Proszę czekać...&nbsp&nbsp&nbsp&nbsp<progress>Proszę
+        czekać...</progress></TD>
+</table>
+</TR>
+<TR height="100">
+<button style="height:40px; width:150px" id="niespodzianka">Przycisk niespodzianka</button>
+<TD><nobr><input type="reset" value="Reset" style="height:50px; width:150px;"></TD>
+<TD><input type="submit" value"=Wyślijformularz" style="height:50px; width:150px"></TD>
+</TR>
+</TABLE>
+</form>
+</body>
 </html>
